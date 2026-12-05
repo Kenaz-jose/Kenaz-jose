@@ -1,130 +1,87 @@
- <div align="center">
+<div align="center">
 
-  <img src="assets/hero.svg" width="100%" alt="Kenaz Jose — Engineering the Future of Intelligence" />
+<img src="assets/hero.svg" width="100%" alt="Kenaz Jose, AI Engineer building LLM systems and multi-agent workflows" />
 
-  <br/>
+<br/>
 
-  <a href="https://hub.xerj.org/contributors/Kenaz-jose">
-    <img src="https://img.shields.io/badge/XERJ%20CORPUS-Selected%20Project-8B5CF6?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Selected for XERJ Corpus" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20LLM%20Systems-06B6D4?style=for-the-badge" alt="AI and LLM Systems" />
-  <img src="https://img.shields.io/badge/Building-What%27s%20Next-111827?style=for-the-badge" alt="Building What's Next" />
+<a href="https://github.com/Kenaz-jose"><img src="https://img.shields.io/badge/GitHub-Kenaz--jose-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/kenaz-jose/"><img src="https://img.shields.io/badge/LinkedIn-kenaz--jose-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://hub.xerj.org/contributors/Kenaz-jose"><img src="https://img.shields.io/badge/XERJ%20Corpus-Contributor-7C3AED?style=flat-square" alt="XERJ Corpus contributor" /></a>
 
 </div>
 
-<h3 align="center">AI Engineer · LLM Systems · Research & Open Source</h3>
+<br/>
 
-<p align="center">
-  I turn ambitious ideas into intelligent systems — building AI agents, engineering language-model architectures, and pushing the boundary between research and real-world applications.
-</p>
+## About
 
-<p align="center">
-  <a href="https://github.com/Kenaz-jose"><img src="https://img.shields.io/badge/GitHub-Kenaz--jose-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kenaz-jose/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://hub.xerj.org/contributors/Kenaz-jose"><img src="https://img.shields.io/badge/XERJ-Contributor-8B5CF6?style=flat-square" alt="XERJ" /></a>
-</p>
+I'm an engineering student from Kerala focused on data science, machine learning and generative AI. I build AI systems that go beyond generating text: they research, critique, verify and improve their own output.
 
----
+My work sits between research and application. I implement language-model architectures from first principles, design multi-agent workflows with evaluation built in, and turn papers into reproducible code.
 
-## `01` — A milestone worth sharing
+## Recognition
 
-**LinkForge was selected for the XERJ Corpus Hub.**
+**LinkForge was selected for the [XERJ Corpus Hub](https://hub.xerj.org/contributors/Kenaz-jose).**
+It is a multi-agent writing assistant that drafts LinkedIn posts through research, evaluation, fact-checking and iterative refinement.
 
-LinkForge is my multi-agent LinkedIn writing assistant, designed to turn ideas into compelling posts through research, evaluation, factual verification, and iterative refinement.
-
-This milestone reflects my interest in building AI systems that go beyond generating text — systems that can research, critique, and improve their own output.
-
-## `02` — What I'm building
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/Kenaz-jose/linkforge">LinkForge</a>
+#### [LinkForge](https://github.com/Kenaz-jose/linkforge)
+Multi-agent AI for professional writing. A structured workflow that researches, generates, evaluates, fact-checks and refines each post.
 
-**Multi-agent AI for professional writing**
-
-A LinkedIn post assistant that combines research, generation, evaluation, fact-checking, and refinement into a structured workflow.
-
-`LangGraph` `LLM Agents` `React` `FastAPI`
+<sub>LangGraph · LLM Agents · React · FastAPI</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/Kenaz-jose/GPT">GPT — From Scratch</a>
+#### [GPT From Scratch](https://github.com/Kenaz-jose/GPT)
+A hands-on implementation of the modern Transformer: attention, RoPE, RMSNorm, SwiGLU, grouped-query attention and KV caching.
 
-**Understanding and engineering language models**
-
-A hands-on implementation journey into Transformer architecture, attention, RoPE, RMSNorm, SwiGLU, grouped-query attention, and KV caching.
-
-`PyTorch` `Transformers` `Deep Learning`
+<sub>PyTorch · Transformers · Deep Learning</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/Kenaz-jose/Doc-Chat">DocChat</a>
+#### [DocChat](https://github.com/Kenaz-jose/Doc-Chat)
+Retrieval-augmented question answering for long PDFs, combining document parsing, hybrid retrieval, vector search and multi-agent reasoning.
 
-**Retrieval-augmented document intelligence**
-
-A document-question-answering system designed for long PDFs, combining document parsing, hybrid retrieval, vector search, and multi-agent reasoning.
-
-`RAG` `ChromaDB` `BM25` `LLMs`
+<sub>RAG · ChromaDB · BM25 · LLMs</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/Kenaz-jose/Credit-Risk-Modelling">CreditGuard — Credit Risk Modelling</a>
+#### [CreditGuard](https://github.com/Kenaz-jose/Credit-Risk-Modelling)
+Interpretable credit-risk prediction with a model-serving API, risk classification and SHAP explanations.
 
-**Interpretable machine learning for risk assessment**
-
-A credit-risk prediction system with a model-serving API, risk classification, and explainability using SHAP.
-
-`Scikit-learn` `SHAP` `FastAPI` `Streamlit`
+<sub>Scikit-learn · SHAP · FastAPI · Streamlit</sub>
 
 </td>
 </tr>
 </table>
 
-## `03` — Technology stack
+## Tech stack
 
-<p align="center"><b>AI, Machine Learning & Research</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn" alt="Python, PyTorch, TensorFlow, and scikit-learn" />
-</p>
+| | |
+|:--|:--|
+| **ML and research** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0F172A?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) |
+| **LLM engineering** | ![LangChain](https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0F172A?style=flat-square&logoColor=A78BFA) ![ChromaDB](https://img.shields.io/badge/ChromaDB-0F172A?style=flat-square&logoColor=60A5FA) |
+| **Backend and data** | ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032) ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=646CFF) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) |
 
-<p align="center"><b>LLM Engineering & Retrieval</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/RAG-Hybrid%20Retrieval-7C3AED?style=for-the-badge" alt="RAG and hybrid retrieval" />
-  <img src="https://img.shields.io/badge/Vector%20Search-ChromaDB-2563EB?style=for-the-badge" alt="ChromaDB" />
-</p>
+## Current focus
 
-<p align="center"><b>Backend, Data & Deployment</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,mongodb,postgres,docker,git,linux" alt="FastAPI, MongoDB, PostgreSQL, Docker, Git, and Linux" />
-</p>
+- **LLM systems.** Building and understanding Transformer-based models from the ground up.
+- **AI agents.** Designing multi-agent workflows with evaluation, tool use and reliable outputs.
+- **Research engineering.** Turning papers and ideas into reproducible implementations and experiments.
+- **Open source.** Building practical systems that connect emerging AI techniques with real problems.
 
-<p align="center"><b>Frontend & Developer Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,typescript,js,html,css,vscode" alt="React, Vite, TypeScript, JavaScript, HTML, CSS, and VS Code" />
-</p>
+<br/>
 
-## `04` — Current direction
-
-- **LLM systems:** building and understanding Transformer-based models from the ground up.
-- **AI agents:** designing multi-agent workflows with evaluation, tool use, and reliable outputs.
-- **Research engineering:** turning papers and ideas into reproducible implementations and experiments.
-- **Open source:** building practical systems that connect emerging AI techniques with real problems.
-
----
-
-<p align="center">
-  <i>Not just using intelligence. Engineering what it can become.</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0891B2&height=3&section=footer" width="100%" alt="" />
-</p>
+<div align="center">
+<sub>Not just using intelligence. Engineering what it can become.</sub>
+</div>
