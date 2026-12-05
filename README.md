@@ -14,7 +14,7 @@
 
 ## About
 
-I'm an engineering student from Kerala focused on data science, machine learning and generative AI. I build AI systems that go beyond generating text: they research, critique, verify and improve their own output.
+I'm an engineering student focused on data science, machine learning and generative AI. I build AI systems that go beyond generating text: they research, critique, verify and improve their own output.
 
 My work sits between research and application. I implement language-model architectures from first principles, design multi-agent workflows with evaluation built in, and turn papers into reproducible code.
 
